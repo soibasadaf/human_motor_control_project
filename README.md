@@ -115,7 +115,80 @@ Problem Definition → Synthetic Data Generation → Data Analysis → Feature E
 
 ## Experiments
 
+The experiments investigate how different machine learning algorithms learn from a dynamic, interdependent human-performance system.
+
+1. **Baseline Modelling:** Establish a baseline using Linear Regression and examine its ability to capture relationships between input features and shot outcomes.
+
+2. **Comparative Model Evaluation:** Compare linear, tree-based, ensemble, kernel-based and instance-based algorithms to investigate differences in predictive behaviour.
+
+3. **Feature Behaviour and Interpretability:** Examine feature importance, multicollinearity and SHAP-based feature contributions to understand how models utilize input variables.
+
+4. **Temporal Dependency Analysis:** Investigate the influence of shot history, accumulated fatigue and recovery dynamics on predictive performance.
+
+5. **V1 vs V2 Comparison:** Examine how modifications to the synthetic data-generating mechanism, particularly extended fatigue and recovery dynamics, influence model behaviour.
+
+6. **Model Failure Analysis:** Investigate prediction errors, nonlinear degradation, instability and model limitations under varying physiological and environmental conditions.
+
+The experiments aim to understand not only which algorithms perform better, but also how their behaviour changes when learning from increasingly complex system dynamics.
+
+
 ## Evaluation
+
+Model performance is evaluated beyond predictive accuracy, with an emphasis on generalization, error behaviour, temporal consistency and the ability to capture nonlinear relationships within the simulated archery system.
+
+### 1. Predictive Performance
+
+Regression metrics are used to measure the difference between predicted and actual arrow distances.
+
+- **MAE:** Average magnitude of prediction errors.
+- **MSE:** Penalizes larger prediction errors more heavily.
+- **RMSE:** Expresses prediction error in the target's original unit (cm).
+- **R²:** Measures the proportion of target variance explained by the model.
+
+### 2. Generalization
+
+Evaluate whether models maintain predictive performance on unseen observations.
+
+- Compare training and testing performance.
+- Examine overfitting and underfitting.
+- Evaluate performance using chronological train-test splits.
+- Investigate the effect of random versus time-aware validation.
+
+### 3. Error Analysis
+
+Examine the distribution and structure of prediction errors.
+
+- Residual distribution and residual plots.
+- Error patterns across different fatigue levels.
+- Prediction errors under varying pressure and environmental conditions.
+- Identification of systematic prediction biases.
+
+### 4. Robustness and Stability
+
+Investigate how consistently models behave under changing input conditions.
+
+- Sensitivity to changes in individual features.
+- Prediction behaviour under extreme fatigue conditions.
+- Stability across different dataset versions.
+- Dependence on correlated or redundant features.
+
+### 5. Interpretability
+
+Evaluate whether model predictions are supported by meaningful feature relationships.
+
+- Feature importance comparison.
+- SHAP-based feature contribution analysis.
+- Identification of features dominating model predictions.
+- Comparison between learned relationships and the intended data-generating mechanisms.
+
+### 6. Temporal Evaluation
+
+Assess whether models account for the sequential nature of shot-level performance.
+
+- Preservation of chronological order during evaluation.
+- Performance across different temporal segments.
+- Evaluation of accumulated fatigue and recovery effects.
+- Investigation of whether historical information improves prediction quality.
 
 ## Results
 
