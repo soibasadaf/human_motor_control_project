@@ -46,6 +46,25 @@ The dataset is synthetic, not collected from real athletes. Its purpose is to cr
 
 ### 2. Conceptual Design
 
+
+```mermaid
+flowchart TD
+    A["Archer's Internal State<br/>Fatigue · Recovery · Experience"]
+    B["Physical & Motor Mechanisms<br/>Tremor · Release Stability · Alignment"]
+    C["Contextual Influences<br/>Pressure · Wind · Competitive Conditions"]
+    D["Shot Outcome<br/>Arrow Distance from Center"]
+
+    A --> B
+    B --> C
+    C --> D
+
+    style A fill:#dbeafe,stroke:#2563eb,color:#1e3a8a,stroke-width:2px
+    style B fill:#d1fae5,stroke:#059669,color:#064e3b,stroke-width:2px
+    style C fill:#fef3c7,stroke:#d97706,color:#78350f,stroke-width:2px
+    style D fill:#ede9fe,stroke:#7c3aed,color:#4c1d95,stroke-width:2px
+```
+
+
 The dataset follows four interconnected layers:
 
 **Latent State → Physical Mechanisms → Environmental Context → Performance Output**
