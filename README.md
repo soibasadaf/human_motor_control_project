@@ -58,10 +58,10 @@ flowchart TD
     B --> C
     C --> D
 
-    style A fill:#dbeafe,stroke:#2563eb,color:#1e3a8a,stroke-width:2px
-    style B fill:#d1fae5,stroke:#059669,color:#064e3b,stroke-width:2px
-    style C fill:#fef3c7,stroke:#d97706,color:#78350f,stroke-width:2px
-    style D fill:#ede9fe,stroke:#7c3aed,color:#4c1d95,stroke-width:2px
+    style A fill:#dbeafe,stroke:#2563eb,color:#1e3a8a,stroke-width:5px
+    style B fill:#d1fae5,stroke:#059669,color:#064e3b,stroke-width:5px
+    style C fill:#fef3c7,stroke:#d97706,color:#78350f,stroke-width:5px
+    style D fill:#ede9fe,stroke:#7c3aed,color:#4c1d95,stroke-width:5px
 ```
 
 
