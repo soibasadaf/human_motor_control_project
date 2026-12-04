@@ -1,4 +1,4 @@
-# Machine Learning Algorithms on Human Control(precision) Data from Archery 
+## Machine Learning Algorithms on Human Control(precision) Data from Archery 
 
 ## Objective
 
