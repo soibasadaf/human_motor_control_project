@@ -35,6 +35,62 @@ Analyze model performance by studying prediction behaviour, failure cases, and t
 
 ## Dataset Design
 
+## Dataset Design
+
+### 1. Dataset Overview
+
+The project uses a synthetically generated, shot-level archery dataset designed to simulate tournament-like performance conditions.
+
+Rather than treating each shot as an independent observation, the dataset models an archer as a dynamic system whose physical condition, motor control, psychological pressure, and environmental context influence shot outcomes over time.
+
+The dataset is synthetic, not collected from real athletes. Its purpose is to create a controlled environment for studying how machine learning algorithms interpret complex, interdependent and temporally evolving human-performance data.
+
+### 2. Conceptual Design
+
+The dataset follows four interconnected layers:
+
+**Latent State → Physical Mechanisms → Environmental Context → Performance Output**
+
+- **Latent State:** Represents the archer's underlying condition, including fatigue, recovery, experience and performance consistency.
+- **Physical Mechanisms:** Represents the physical and motor-control effects associated with the archer's current state, such as tremor, release instability and alignment variation.
+- **Environmental Context:** Represents external influences such as wind and competitive pressure.
+- **Performance Output:** Represents the observable result of the shot.
+
+The central idea is that shot performance is not determined by a single variable. It emerges from interactions between multiple internal and external mechanisms.
+
+### 3. Feature Architecture
+
+Features are organized according to their role in the simulated performance system.
+
+| Feature group | Representative variables |
+|---|---|
+| Archer state | Fatigue, recovery time, experience |
+| Physiological response | Heart-rate change, tremor |
+| Motor control | Release-angle error, bow-alignment variability, anchor variation |
+| Psychological context | Pressure, skill consistency |
+| Environmental context | Wind |
+| Temporal history | Previous score, accumulated performance state |
+| Target | Arrow distance from center |
+
+### 4. Dataset Versions
+
+**V1 – Baseline System**
+
+The first version establishes the initial synthetic performance system, with interconnected physical, psychological and environmental variables.
+
+**V2 – Extended State Dynamics**
+
+The second version introduces an extended fatigue and recovery representation inspired by the Banister fitness-fatigue model, alongside modifications to the underlying state dynamics.
+The purpose of maintaining two versions is to examine how changes in the data-generating mechanism affect model behaviour, predictive performance and the ability to capture underlying relationships.
+
+### 5. Target Variable
+
+The prediction target is:
+`Arrow distance from center (cm)`
+This represents the distance between the arrow's impact point and the centre of the target.
+A smaller value indicates greater precision.
+The prediction task is therefore framed as a regression problem rather than a classification problem.
+
 ## Machine Learning Pipeline
 
 Problem Definition → Synthetic Data Generation → Data Analysis → Feature Engineering → ML Model Training → Evaluation → Interpretation → Failure Analysis → Insights → Improvement
