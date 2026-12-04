@@ -138,61 +138,41 @@ The experiments aim to understand not only which algorithms perform better, but 
 
 ## Evaluation
 
-Model performance is evaluated beyond predictive accuracy, with an emphasis on generalization, error behaviour, temporal consistency and the ability to capture nonlinear relationships within the simulated archery system.
+V1 models were evaluated using a chronological 80/20 train-test split, with 800 observations for training and 200 for testing.
 
-### 1. Predictive Performance
+### 1. Initial Linear Regression (15 Features)
 
-Regression metrics are used to measure the difference between predicted and actual arrow distances.
+| Metric | Score |
+|---|---:|
+| MAE | 1.1218 |
+| RMSE | 1.3670 |
+| R² | 0.4031 |
 
-- **MAE:** Average magnitude of prediction errors.
-- **MSE:** Penalizes larger prediction errors more heavily.
-- **RMSE:** Expresses prediction error in the target's original unit (cm).
-- **R²:** Measures the proportion of target variance explained by the model.
+### 2. Comparative Model Evaluation (35 Features)
 
-### 2. Generalization
+Nine regression algorithms were evaluated and ranked by RMSE.
 
-Evaluate whether models maintain predictive performance on unseen observations.
+| Model | MAE | RMSE | R² |
+|---|---:|---:|---:|
+| Linear Regression | 0.1704 | 0.2177 | 0.9849 |
+| Ridge Regression | 0.1728 | 0.2200 | 0.9845 |
+| Gradient Boosting | 0.2811 | 0.3530 | 0.9602 |
+| XGBoost | 0.3152 | 0.4385 | 0.9386 |
+| Random Forest | 0.3614 | 0.5217 | 0.9131 |
+| Decision Tree | 0.5930 | 0.9389 | 0.7184 |
+| SVR | 0.7900 | 1.1860 | 0.5507 |
+| KNN Regression | 0.8955 | 1.2103 | 0.5321 |
+| Lasso Regression | 1.2411 | 1.5921 | 0.1904 |
 
-- Compare training and testing performance.
-- Examine overfitting and underfitting.
-- Evaluate performance using chronological train-test splits.
-- Investigate the effect of random versus time-aware validation.
+### 3. Key Observations
 
-### 3. Error Analysis
+- Linear Regression achieved the best overall results in the comparative evaluation.
+- Ridge Regression performed almost identically to Linear Regression.
+- Gradient Boosting, XGBoost and Random Forest also showed strong predictive performance.
+- Lasso Regression recorded the highest prediction error among the evaluated models.
+- Expanding the feature set from 15 to 35 substantially improved Linear Regression performance.
 
-Examine the distribution and structure of prediction errors.
-
-- Residual distribution and residual plots.
-- Error patterns across different fatigue levels.
-- Prediction errors under varying pressure and environmental conditions.
-- Identification of systematic prediction biases.
-
-### 4. Robustness and Stability
-
-Investigate how consistently models behave under changing input conditions.
-
-- Sensitivity to changes in individual features.
-- Prediction behaviour under extreme fatigue conditions.
-- Stability across different dataset versions.
-- Dependence on correlated or redundant features.
-
-### 5. Interpretability
-
-Evaluate whether model predictions are supported by meaningful feature relationships.
-
-- Feature importance comparison.
-- SHAP-based feature contribution analysis.
-- Identification of features dominating model predictions.
-- Comparison between learned relationships and the intended data-generating mechanisms.
-
-### 6. Temporal Evaluation
-
-Assess whether models account for the sequential nature of shot-level performance.
-
-- Preservation of chronological order during evaluation.
-- Performance across different temporal segments.
-- Evaluation of accumulated fatigue and recovery effects.
-- Investigation of whether historical information improves prediction quality.
+These results establish the V1 baseline for comparison with V2.
 
 ## Results
 
