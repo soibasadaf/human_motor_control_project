@@ -33,7 +33,6 @@ Build a synthetic dataset that simulates real-world archery conditions using con
 Use observable data and measurements to train classical machine learning models and evaluate how they learn, predict, and behave under different conditions.
 Analyze model performance by studying prediction behaviour, failure cases, and the hidden structures behind observed data.
 
-## Dataset Design
 
 ## Dataset Design
 
