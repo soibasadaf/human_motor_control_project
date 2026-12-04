@@ -47,22 +47,24 @@ The dataset is synthetic, not collected from real athletes. Its purpose is to cr
 ### 2. Conceptual Design
 
 
+
 ```mermaid
 flowchart TD
-    A["Archer's Internal State<br/>Fatigue · Recovery · Experience"]
-    B["Physical & Motor Mechanisms<br/>Tremor · Release Stability · Alignment"]
-    C["Contextual Influences<br/>Pressure · Wind · Competitive Conditions"]
-    D["Shot Outcome<br/>Arrow Distance from Center"]
+    A["<br/><b>Archer's Internal State</b><br/><br/>Fatigue · Recovery · Experience<br/><br/>"]
+    B["<br/><b>Physical & Motor Mechanisms</b><br/><br/>Tremor · Release Stability · Alignment<br/><br/>"]
+    C["<br/><b>Contextual Influences</b><br/><br/>Pressure · Wind · Competitive Conditions<br/><br/>"]
+    D["<br/><b>Shot Outcome</b><br/><br/>Arrow Distance from Center<br/><br/>"]
 
     A --> B
     B --> C
     C --> D
 
-    style A fill:#dbeafe,stroke:#2563eb,color:#1e3a8a,stroke-width:5px
-    style B fill:#d1fae5,stroke:#059669,color:#064e3b,stroke-width:5px
-    style C fill:#fef3c7,stroke:#d97706,color:#78350f,stroke-width:5px
-    style D fill:#ede9fe,stroke:#7c3aed,color:#4c1d95,stroke-width:5px
+    style A fill:#dbeafe,stroke:#2563eb,color:#1e3a8a,stroke-width:2px
+    style B fill:#d1fae5,stroke:#059669,color:#064e3b,stroke-width:2px
+    style C fill:#fef3c7,stroke:#d97706,color:#78350f,stroke-width:2px
+    style D fill:#ede9fe,stroke:#7c3aed,color:#4c1d95,stroke-width:2px
 ```
+
 
 
 The dataset follows four interconnected layers:
