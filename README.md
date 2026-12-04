@@ -178,8 +178,4 @@ These results establish the V1 baseline for comparison with V2.
 
 ## Project Structure
 
-## Technologies Used
-
-## Future Work
-
 ## Author / Learning Journey
